@@ -154,11 +154,11 @@ The lexical aliases, derived from the label in each language, always resolve for
 
 ###RDA constrained and unconstrained properties and their relationship
 
-A major goal of RDA from the beginning was to be usable by non-library applications. That important point suggests that one way to look at the relationship between the RDA constrained and unconstrained properties is to think of the unconstrained set as basic RDA--usable by anyone--and the constrained set as an Application Profile (not yet fully documented), containing the additional information required to use RDA in a FRBR-based bibliographic metadata environment.
+A major goal of RDA from the beginning was to be usable by non-library applications. That important point suggests that one way to look at the <a name="constrained and unconstrained">relationship between the RDA constrained and unconstrained properties</a> is to think of the unconstrained set as basic RDA--usable by anyone--and the constrained set as an Application Profile (not yet fully documented), containing the additional information required to use RDA in a FRBR-based bibliographic metadata environment.
 
 To enable such a broad array of uses, the unconstrained set of properties does not assume the use of the RDA Data Model, based on FRBR and FRAD. Both sets have similar semantics (definitions), but the constrained set includes additional information:
 
-_Domain and Range_ 
+_<a name="Domain and Range">Domain and Range<a/>_ 
 
 For RDA the domain is expressed using the classes defined for RDA at http://www.rdaregistry.info/Elements/c/. These include the four WEMI classes (Work, Expression, Manifestation and Item), plus Agent and the FRAD classes (Person, Corporate Body and Family). 
 
@@ -206,7 +206,7 @@ RDA exists in a multiple schema world, not in a silo. Taking advantage of the po
 
 Mapping is essential to this new environment, in ways very different than the crosswalking used extensively in the traditional environment. Crosswalks work reasonably well in a closed world where the focus is on schema to schema transformations, where the ‘maps’ created were essentially documents intended for use in particular applications. [see Dunsire article in ‘Resources’ for more on these issues]
 
-Any discussion on mapping must necessarily be based on an understanding of unconstrained and constrained properties, domains and ranges.
+Any discussion on mapping must necessarily be based on an understanding of [unconstrained and constrained properties](#constrained and unconstrained), [domains and ranges](#Domain and Range).
 
 ##Basic mapping guidelines and examples: subproperty relationships
 
@@ -225,10 +225,10 @@ Some of the relationships shown above might be expressed as triples (shown here 
 
 or, using canonical URIs:
 
-* rdaw:P10203 rdfs:subPropertyOf rdaw:P10061
-* rdaw:P10061 rdfs:subPropertyOf rdaw:P10065
-* rdaw:P10065 rdfs:range rdac:C10002
-* rdaw:P10061 rdfs:range rdac:C10002
+* [rdaw:P10203](http://www.rdaregistry.info/Elements/w/#P10203) rdfs:subPropertyOf [rdaw:P10061](http://www.rdaregistry.info/Elements/w/#P10061)
+* [rdaw:P10061](http://www.rdaregistry.info/Elements/w/#P10061) rdfs:subPropertyOf [rdaw:P10065](http://www.rdaregistry.info/Elements/w/#P10065)
+* [rdaw:P10065](http://www.rdaregistry.info/Elements/w/#P10065) rdfs:range [rdac:C10002](http://www.rdaregistry.info/Elements/c/#C10002)
+* [rdaw:P10061](http://www.rdaregistry.info/Elements/w/#P10061) rdfs:range [rdac:C10002](http://www.rdaregistry.info/Elements/c/#C1000)
 
 Viewing the same map from the top-down, it’s clear that there is a gap in the general DC properties in that dc:creator is not explicitly defined as a subproperty of dc:contributor, although it’s clear from the definitions of those two properties that dc:creator is a refinement of dc:contributor.
 
