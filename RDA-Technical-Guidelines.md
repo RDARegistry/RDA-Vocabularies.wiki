@@ -1,4 +1,6 @@
-## About this document
+#RDA Technical Guidelines
+
+#### About this document
 
 This Technical Guidelines document is a guide for RDA usage within a local application. It instructs developers on how to use RDA data available via the RDA Registry. The Technical Guidelines are intended for the use of technical users of the data, and explain the decisions that underlie the data and the structure of the RDA Registry.
  
@@ -29,11 +31,11 @@ Further information on these three models is available in the References section
 Possibly the most important shift in bibliographic approaches that RDA represents is the focus on relationships. RDA is currently focused on seven entities, falling into two groups: Work/Expression/Manifestation/Item (WEMI) for describing and identifying resources; and Person/Family/Corporate body (PFC) for describing and identifying the agents responsible for various aspects of resources. The entities are defined and distinct and RDA assigns separate sets of attributes to them.
 
 ﻿
-_Figure 1: RDA entity relationships_
+![Figure 1: RDA entity relationships](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-1.jpg?raw=true)
 
 Because several aspects of FRBR were in flux at the time the RDA standard vocabularies were near completion, RDA defined some of the FRBR entities for itself, including Agent as the super-entity for the FRAD group. The classes and properties for “FRBR in RDA” are available in the Open Metadata Registry (http://metadataregistry.org/schema/show/id/14.html).  
 
-_Figure 2: Relationships and cardinalities between the major RDA entities_
+![Figure 2: Relationships and cardinalities between the major RDA entities](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-2.jpg?raw=true)
 
 The entities in the WEMI group are inter-locked when used to describe a single resource.
 * An Expression must express one and only one Work
@@ -93,7 +95,7 @@ RDA element sets include:
 * a set for the RDA super-entity Agent properties including the RDA entities Person, Family, Corporate Body, representing the RDA elements for their attributes and relationships.
 * a set of unconstrained properties without links to the RDA entities for use by non-FRBR applications, representing generalized RDA elements for attributes and relationships. These ‘unconstrained’ elements are in a separate set, but they have the same internal relationships as the elements in the ‘constrained’ sets.
 
-_Figure 3: Sets of RDA properties and related change feeds_
+![Figure 3: Sets of RDA properties and related change feeds](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-3.jpg?raw=true)
 
 The draft version of the RDA elements available at http://rdvocab.info were never officially published, so those elements are now deprecated, with users and applications redirected to the current official versions at http://www.rdaregistry.info. A Map from deprecated to published RDA properties contains redirections for the most popular properties that have been deprecated; a [Map from deprecated to published RDA classes](http://www.rdaregistry.info/Maps/mapRDAOld2NewClass.html) contains redirections for all of the classes that have been deprecated.
 
@@ -124,9 +126,9 @@ The GitHub Issues page: https://github.com/RDARegistry/RDA-Vocabularies/issues i
 
 Among the important goals of the evolving RDA Registry is to build an infrastructure that can grow not only in English, but in other languages used in countries adopting RDA. To support that objective, the RDA Registry design illustrates some decisions that reflect commitment to those objectives, but are quite different than choices made by other evolving standards. Some specific aspects can be seen in the image below:
 
-_Figure 4: Aspects of the RDA Registry that support RDA's multilingual environment_
+![Figure 4: Aspects of the RDA Registry that support RDA's multilingual environment](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-4.jpg?raw=true)
 
-Use of Slash URIs 
+_Use of Slash URIs_ 
 
 The RDA Registry uses slash URIs to enable download of individual properties/classes instead of the entire schema download required by hash URIs. Download of the entire set of ontologies, by set or in its entirety, is provided by GitHub as .zip or .tar files.
 
@@ -162,7 +164,7 @@ For RDA the domain is expressed using the classes defined for RDA at http://www.
 
 The range defines the specific set to which the value belongs (ex. Work) and the context in which it must be understood. Any statement that associates a constrained RDA descriptive element (a ‘subject’ in RDF terms) with a resource (an ‘object’ in RDF) must adhere to the requirements expressed by Domain and Range assigned.
 
-_Figure 5: A search for "author" brings up the property "has author" and two other properties where "author" is present in the property label or definition_
+![Figure 5: A search for "author" brings up the property "has author" and two other properties where "author" is present in the property label or definition](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-5.jpg?raw=true)
 
 Note that there is no display on the page above for domain or range for ‘has author’, but the textual definition contains the information: 
 
@@ -170,13 +172,13 @@ Note that there is no display on the page above for domain or range for ‘has a
 
 In the representation below, work is the domain, person, family, or corporate body is the range. The HTML page seen in Fig. 1 assumes that the user is human, and thus can read the definition. However, the technical version of this page provides information intended for machines, which does not assume human interpretations.
 
-_Figure 6: This "turtle" (ttl) version of "has author" includes an explicit domain and range, each of which points to a class_
+![Figure 6: This "turtle" (ttl) version of "has author" includes an explicit domain and range, each of which points to a class](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-6.jpg?raw=true)
 
 The domain in the illustration above refers to C10001, which is the identifier for Work; the range refers to C10002, the class of Agent, which includes Person, Corporate Body and Family. 
 
 For more information on the uses of unconstrained properties, see the sections on Mapping [link] and Extension and refinement [link].
 
-_Figure 7: Listing of RDA classes from the RDA Registry (http://www.rdaregistry.info/Elements/c/)
+![Figure 7: Listing of RDA classes from the RDA Registry](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-7.jpg?raw=true)
 
 ##Usage, interpretation and inference
 
@@ -184,7 +186,7 @@ Developers using RDA need to understand the ramifications of these constraints a
 
 As an example, the RDA Registry includes the following information for the constrained property “has preferred title for the work”:
 
-_Figure 8: Basic information on properties contained in the RDA Registry_
+![Figure 8: Basic information on properties contained in the RDA Registry](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-8.jpg?raw=true)
 
 The use of the domain of rda:Work in the constrained property limits its use to the top level of the WEMI stack, while the unconstrained property does not. When the constrained property is used in the context of the RDA model, it defines a ‘preferred title’ as an attribute of an rda:Work, which is defined as “A distinct intellectual or artistic creation (i.e., the intellectual or artistic content)”. However, the unconstrained version states its context quite differently, substituting the more general ‘resource’ for the more specific ‘Work’ of the RDA constrained property, and does not apply the ‘preferred title’ attribute to any particular class of ‘thing’.  In the RDF world “Resources can be anything, including documents, people, physical objects, and abstract concepts.” (http://www.w3.org/TR/2014/NOTE-rdf11-primer-20140624/). Thus from the more specific notion of ‘work’ to the more general ‘any thing’, a very important shift is evident between constrained and unconstrained properties.
 
@@ -212,7 +214,7 @@ Traditional ‘Format-to-Format’ crosswalks generally designed for use within 
 
 The map example below is defined as a ‘bottom-up’ map, starting from a very specific term and rising to seek the most general concept, in this case the Dublin Core contributor element. In this image, relationships that are not currently formally available show as a dotted line.
 
-_Figure 9: A speculative example of a map including a variety of schemas_
+![Figure 9: A speculative example of a map including a variety of schemas](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-9.jpg?raw=true)
 
 Some of the relationships shown above might be expressed as triples (shown here in plain text):
 
@@ -230,11 +232,11 @@ or, using canonical URIs:
 
 Viewing the same map from the top-down, it’s clear that there is a gap in the general DC properties in that dc:creator is not explicitly defined as a subproperty of dc:contributor, although it’s clear from the definitions of those two properties that dc:creator is a refinement of dc:contributor.
 
-_Figure 10: Identifying gaps in the top layer of a map_
+![Figure 10: Identifying gaps in the top layer of a map](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-10.jpg?raw=true)
 
 Seen below is an example map of the element sets dealing with “Audience”.  All of the blue arrows reflect subproperty relationships with other schemas, with the unconstrained property rdau: “Intended audience” serving as the gathering point for audience properties from other, non-RDA schemas as well as the constrained rdaw: “Intended audience”. The filled blue properties are both unconstrained, and the red arrow connecting them reflects the fact that either the ISBD or the RDA unconstrained properties could serve to gather the related subproperties.
 
-_Figure 11: A speculative example of a map of audience properties including a variety of schemas_
+![Figure 11: A speculative example of a map of audience properties including a variety of schemas](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-11.jpg?raw=true)
 
 Some additional maps expressed as RDF triples in Turtle, are included in the RDA Registry as part of the tools tab: http://www.rdaregistry.info/Maps/index.html. 
             
@@ -246,12 +248,11 @@ Mapping value vocabularies, whether expressed in SKOS or not, depends not on the
 
 For example, the definition of the MARC 21 code “e” is “Intended for adults”.  Unimarc and PBCore don’t provide definitions at all, but Unimarc separates adults into “general” and “serious” categories, which, without definitions, are difficult to determine in relationship to other attempts to categorize audiences.
 
-_Figure 12: A speculative example of a map of audience concepts from a variety of value vocabularies_
+![Figure 12: A speculative example of a map of audience concepts from a variety of value vocabularies](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-12.jpg?raw=true)
 
 Maps can bridge different vocabularies in a variety of ways. The RDA Registry includes a number of maps, among them a map from RDA relationship designators to MARC Relators. These are solely intended for machines, so are expressed in a very terse way. As an example, the first portion of the RDA to MARC Relators map looks like this in a Turtle (terse triple language, or ttl) serialization.
 
-The subject of each mapping is an RDA unconstrained property with no domain or range and typed as rdfs:Property. The property represents a relationship element or a relationship designator from Appendix I of the RDA Toolkit, not differentiated with respect to RDA entities.
-The predicate of each mapping is a SKOS property with no domain or range.
+The subject of each mapping is an RDA unconstrained property with no domain or range and typed as rdfs:Property. The property represents a relationship element or a relationship designator from Appendix I of the RDA Toolkit, not differentiated with respect to RDA entities. The predicate of each mapping is a SKOS property with no domain or range.
 
 The object of each mapping is the URI of a MARC relator code with no domain or range and typed as skos:Concept, rdfs:Property, owl:ObjectProperty, and mads:Topic. This map is embedded in the Unconstrained properties element set (Maps can bridge different vocabularies in a variety of ways. The RDA Registry includes a number of maps, among them a map from RDA relationship designators to MARC Relators. These are solely intended for machines, so are expressed in a very terse way. As an example, the first portion of the RDA to MARC Relators map looks like this in a Turtle (terse triple language, or ttl) serialization.
 
@@ -260,11 +261,11 @@ The predicate of each mapping is a SKOS property with no domain or range.
 
 The object of each mapping is the URI of a MARC relator code with no domain or range and typed as skos:Concept, rdfs:Property, owl:ObjectProperty, and mads:Topic. This map is embedded in the Unconstrained properties element set.(http://www.rdaregistry.info/Elements/u/)
 
-_Figure 13: a portion of the RDA to MARC Relators map. For the complete map, see: http://www.rdaregistry.info/Maps/mapRDA2MRC.html]_
+![Figure 13: a portion of the RDA to MARC Relators map](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-13.jpg?raw=true)
 
 The triples above are shown in the blue central cells in the table below, with the labels added at each end. 
 
-_Figure 14: An expanded tabular view of a portion of the RDA to MARC Relator map discussed previously._
+[Figure 14: An expanded tabular view of a portion of the RDA to MARC Relator map discussed previously](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-14.jpg?raw=true)
 
 ##Extension and refinement
 
@@ -278,7 +279,7 @@ There are a number of use cases for extension and/or refinement of RDA propertie
 2. The users of a particular domain desire to be able to discover materials with a finer granularity of types or topics, so far unavailable in RDA
 3. A specialized community has a different understanding of a related domain, but wishes to use RDA as their basis for description. A common example of this is the situation where most non-specialist libraries don’t distinguish between colorized and original versions of movies when determining the boundaries of a work, but specialized media collections often consider them separate works.
 
-_Figure 15: Illustration of possible extension of an RDA property_
+![Figure 15: Illustration of possible extension of an RDA property](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-15.jpg?raw=true)
 
 The scenario illustrated in the diagram above shows how a general RDA relationship property can be extended to a different community--here a fictional children’s literature community--using a similar subproperty relationship already part of RDA as a model for extension. In this case the extending community would need to build and expose their extensions in standard ways so that others could benefit from their work and understand their data.
 
@@ -288,7 +289,7 @@ The notion of extension as shown above assumes a trust of the base vocabulary ma
 
 RDA value vocabularies, although extensive, show gaps in several areas, particularly in technical and media subjects. One example is the absence of the term ‘flash drive’ in the computer carrier section of the RDA Carrier Type Vocabulary (http://metadataregistry.org/concept/list/vocabulary_id/46.html). One solution for specialized libraries is to extend particular value vocabularies in their area of interest in order to meet their needs.  Below is the abbreviated rdf version of a mock-up, in the OMR Sandbox, of what a concept of “USB flash drive” might look like.
 
-_Figure 16: Example of vocabulary extension related to RDA Carrier Type vocabulary using the "skos:inScheme" property.
+![Figure 16: Example of vocabulary extension related to RDA Carrier Type vocabulary using the "skos:inScheme" property](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-16.jpg?raw=true)
 
 ##Additional resources
 
