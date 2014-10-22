@@ -263,7 +263,7 @@ The object of each mapping is the URI of a MARC relator code with no domain or r
 
 The triples above are shown in the blue central cells in the table below, with the labels added at each end. 
 
-[Figure 14: An expanded tabular view of a portion of the RDA to MARC Relator map discussed previously](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-14.jpg?raw=true)
+![Figure 14: An expanded tabular view of a portion of the RDA to MARC Relator map discussed previously](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-14.jpg?raw=true)
 
 ##Extension and refinement
 
