@@ -95,7 +95,7 @@ RDA element sets include:
 
 | Set Name      | Registry Set URI | OMR History Page | OMR Atom Feed |
 | ---------- | ------------- |    -----------    | ------------- |
-| Classes  | [../Elements/c/](http://rdaregistry.info/Elements/c/ | [../schema_id/83.html](http://metadataregistry.org/schemahistory/list/schema_id/83.html) | [../schema_id/83.atom](http://metadataregistry.org/schemahistory/list/schema_id/83.atom) |
+| Classes  | [../Elements/c/](http://rdaregistry.info/Elements/c/) | [../schema_id/83.html](http://metadataregistry.org/schemahistory/list/schema_id/83.html) | [../schema_id/83.atom](http://metadataregistry.org/schemahistory/list/schema_id/83.atom) |
 | Work Properties | [../Elements/w/](http://rdaregistry.info/Elements/w/) | [../schema_id/77.html](http://metadataregistry.org/schemahistory/list/schema_id/77.html) | [../schema_id/77.atom](http://metadataregistry.org/schemahistory/list/schema_id/77.atom)   |
 | Expression Properties | [../Elements/e/](http://rdaregistry.info/Elements/e/) | [../schema_id/78.html](http://metadataregistry.org/schemahistory/list/schema_id/78.html) | [../schema_id/78.atom](http://metadataregistry.org/schemahistory/list/schema_id/78.atom)   |
 | Manifestation Properties | [../Elements/m/](http://rdaregistry.info/Elements/m/) | [../schema_id/79.html](http://metadataregistry.org/schemahistory/list/schema_id/79.html)| [../schema_id/79.atom](http://metadataregistry.org/schemahistory/list/schema_id/79.atom)   |
