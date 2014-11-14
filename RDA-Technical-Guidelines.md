@@ -93,7 +93,18 @@ RDA element sets include:
 * a set for the RDA super-entity Agent properties including the RDA entities Person, Family, Corporate Body, representing the RDA elements for their attributes and relationships.
 * a set of unconstrained properties without links to the RDA entities for use by non-FRBR applications, representing generalized RDA elements for attributes and relationships. These ‘unconstrained’ elements are in a separate set, but they have the same internal relationships as the elements in the ‘constrained’ sets.
 
-![Figure 3: Sets of RDA properties and related change feeds](https://raw.githubusercontent.com/wiki/RDARegistry/RDA-Vocabularies/TG-images/Fig-3.jpg?raw=true)
+| Set Name      | Registry Set URI | OMR History Page | OMR Atom Feed |
+| ---------- | ------------- |    -----------    | ------------- |
+| Classes  | [../Elements/c/](http://rdaregistry.info/Elements/c/ “../Elements/c/”)| [../schema_id/83.html](http://metadataregistry.org/schemahistory/list/schema_id/83.html “../schema_id/83.html”) | [../schema_id/83.atom](http://metadataregistry.org/schemahistory/list/schema_id/83.atom “../schema_id/83.atom”) |
+| Work Properties | [../Elements/w/](http://rdaregistry.info/Elements/w/ “../Elements/w/”) | [../schema_id/77.html](http://metadataregistry.org/schemahistory/list/schema_id/77.html “../schema_id/77.html”) | [../schema_id/77.atom](http://metadataregistry.org/schemahistory/list/schema_id/77.atom “../schema_id/77.atom”)   |
+| Expression Properties | [../Elements/e/](http://rdaregistry.info/Elements/e/ “../Elements/e/”) | [../schema_id/78.html](http://metadataregistry.org/schemahistory/list/schema_id/78.html “../schema_id/78.html”) | [../schema_id/78.atom](http://metadataregistry.org/schemahistory/list/schema_id/78.atom “../schema_id/78.atom”)   |
+| Manifestation Properties | [../Elements/m/](http://rdaregistry.info/Elements/m/ “../Elements/m/”) | [../schema_id/79.html](http://metadataregistry.org/schemahistory/list/schema_id/79.html “../schema_id/79.html”)| [../schema_id/79.atom](http://metadataregistry.org/schemahistory/list/schema_id/79.atom “../schema_id/79.atom”)   |
+| Item Properties | [../Elements/i/](http://rdaregistry.info/Elements/i/ “../Elements/i/”) | [../schema_id/80.html](http://metadataregistry.org/schemahistory/list/schema_id/80.html “../schema_id/80.html”)| [../schema_id/80.atom](http://metadataregistry.org/schemahistory/list/schema_id/80.atom “../schema_id/80.atom”)   |
+| Agent Properties | [../Elements/a/](http://rdaregistry.info/Elements/a/ “../Elements/a/”) | [../schema_id/81.html](http://metadataregistry.org/schemahistory/list/schema_id/81.html “../schema_id/81.html”)| [../schema_id/81.atom](http://metadataregistry.org/schemahistory/list/schema_id/81.atom “../schema_id/81.atom”)   |
+| Unconstrained Properties | [../Elements/u/](http://rdaregistry.info/Elements/u/ “../Elements/u/”) | [../schema_id/82.html](http://metadataregistry.org/schemahistory/list/schema_id/82.html “../schema_id/82.html”)| [../schema_id/82.atom](http://metadataregistry.org/schemahistory/list/schema_id/82.atom “../schema_id/82.atom”)   |
+
+*Figure 3: Sets of RDA properties and related change feeds*
+
 
 The draft version of the RDA elements available at http://rdvocab.info were never officially published, so those elements are now deprecated, with users and applications redirected to the current official versions at http://www.rdaregistry.info. A Map from deprecated to published RDA properties contains redirections for the most popular properties that have been deprecated; a [Map from deprecated to published RDA classes](http://www.rdaregistry.info/Maps/mapRDAOld2NewClass.html) contains redirections for all of the classes that have been deprecated.
 
