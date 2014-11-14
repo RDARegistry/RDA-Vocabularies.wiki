@@ -95,13 +95,13 @@ RDA element sets include:
 
 | Set Name      | Registry Set URI | OMR History Page | OMR Atom Feed |
 | ---------- | ------------- |    -----------    | ------------- |
-| Classes  | [../Elements/c/](http://rdaregistry.info/Elements/c/) | [../schema_id/83.html](http://metadataregistry.org/schemahistory/list/schema_id/83.html) | [../schema_id/83.atom](http://metadataregistry.org/schemahistory/list/schema_id/83.atom) |
-| Work Properties | [../Elements/w/](http://rdaregistry.info/Elements/w/) | [../schema_id/77.html](http://metadataregistry.org/schemahistory/list/schema_id/77.html) | [../schema_id/77.atom](http://metadataregistry.org/schemahistory/list/schema_id/77.atom)   |
-| Expression Properties | [../Elements/e/](http://rdaregistry.info/Elements/e/) | [../schema_id/78.html](http://metadataregistry.org/schemahistory/list/schema_id/78.html) | [../schema_id/78.atom](http://metadataregistry.org/schemahistory/list/schema_id/78.atom)   |
-| Manifestation Properties | [../Elements/m/](http://rdaregistry.info/Elements/m/) | [../schema_id/79.html](http://metadataregistry.org/schemahistory/list/schema_id/79.html)| [../schema_id/79.atom](http://metadataregistry.org/schemahistory/list/schema_id/79.atom)   |
-| Item Properties | [../Elements/i/](http://rdaregistry.info/Elements/i/) | [../schema_id/80.html](http://metadataregistry.org/schemahistory/list/schema_id/80.html)| [../schema_id/80.atom](http://metadataregistry.org/schemahistory/list/schema_id/80.atom)   |
-| Agent Properties | [../Elements/a/](http://rdaregistry.info/Elements/a/) | [../schema_id/81.html](http://metadataregistry.org/schemahistory/list/schema_id/81.html)| [../schema_id/81.atom](http://metadataregistry.org/schemahistory/list/schema_id/81.atom)   |
-| Unconstrained Properties | [../Elements/u/](http://rdaregistry.info/Elements/u/) | [../schema_id/82.html](http://metadataregistry.org/schemahistory/list/schema_id/82.html)| [../schema_id/82.atom](http://metadataregistry.org/schemahistory/list/schema_id/82.atom)   |
+| Classes  | [../Elements/c/](http://rdaregistry.info/Elements/c/) | [../schema_id/83.html](http://metadataregistry.org/schemahistory/list/schema_id/83.html) | [../schema_id/83.atom](http://metadataregistry.org/schemahistory/feed/schema_id/83.atom) |
+| Work Properties | [../Elements/w/](http://rdaregistry.info/Elements/w/) | [../schema_id/77.html](http://metadataregistry.org/schemahistory/list/schema_id/77.html) | [../schema_id/77.atom](http://metadataregistry.org/schemahistory/feed/schema_id/77.atom)   |
+| Expression Properties | [../Elements/e/](http://rdaregistry.info/Elements/e/) | [../schema_id/78.html](http://metadataregistry.org/schemahistory/list/schema_id/78.html) | [../schema_id/78.atom](http://metadataregistry.org/schemahistory/feed/schema_id/78.atom)   |
+| Manifestation Properties | [../Elements/m/](http://rdaregistry.info/Elements/m/) | [../schema_id/79.html](http://metadataregistry.org/schemahistory/list/schema_id/79.html)| [../schema_id/79.atom](http://metadataregistry.org/schemahistory/feed/schema_id/79.atom)   |
+| Item Properties | [../Elements/i/](http://rdaregistry.info/Elements/i/) | [../schema_id/80.html](http://metadataregistry.org/schemahistory/list/schema_id/80.html)| [../schema_id/80.atom](http://metadataregistry.org/schemahistory/feed/schema_id/80.atom)   |
+| Agent Properties | [../Elements/a/](http://rdaregistry.info/Elements/a/) | [../schema_id/81.html](http://metadataregistry.org/schemahistory/list/schema_id/81.html)| [../schema_id/81.atom](http://metadataregistry.org/schemahistory/feed/schema_id/81.atom)   |
+| Unconstrained Properties | [../Elements/u/](http://rdaregistry.info/Elements/u/) | [../schema_id/82.html](http://metadataregistry.org/schemahistory/list/schema_id/82.html)| [../schema_id/82.atom](http://metadataregistry.org/schemahistory/feed/schema_id/82.atom)   |
 
 *Figure 3: Sets of RDA properties and related change feeds*
 
