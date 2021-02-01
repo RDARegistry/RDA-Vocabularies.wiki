@@ -1,3 +1,5 @@
+## As of 2021-02-01, the RDA Technical Guidelines have been updated and are now available at http://www.rdaregistry.info/rgGuide/.
+
 #### About this document
 
 This Technical Guidelines document is a guide for RDA usage within a local application. It instructs developers on how to use RDA data available via the RDA Registry. The Technical Guidelines are intended for the use of technical users of the data, and explain the decisions that underlie the data and the structure of the RDA Registry.
